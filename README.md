@@ -4,7 +4,7 @@
 - 🌱 (I'm also familiar with React, Python, SQL, Node.js, Next.js, Docker, Android Studio and Agile project management)
 - 💞️ I’m looking to work and collaborate on useful stuff.
 - 📫 How to reach me: filip_sjostrand@hotmail.com
-- 🖥️ Website (Portfolio/Todo): https://filipsjostrand.github.io
+- 🖥️ Website (Portfolio/Todo): https://filipsjostrand.github.io / https://filip-sjostrand-cv.netlify.app/
 - 🖥️ Website++ (Sleep ideas): https://99sleepideas.com
 - 🖥️ Website++ (Weather Forecast): https://next-js-weather-project.vercel.app - Android/PC
 - 🖥️ Website++ (Trivia Game): https://next-js-trivia-game.vercel.app
